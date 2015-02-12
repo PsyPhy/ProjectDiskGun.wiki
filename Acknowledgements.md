@@ -9,4 +9,6 @@ The following people have contributed to the creation of this Unity project:
 
 The following assets from external sources have been used to implement this Unity project:
 
-* _(List the first one here. For instance, if we use Top Down SF assets we should acknowledge that and put a link to their web page or a link to the resource in the Assets Store)_.
+* The DiskGun project is built in part on the Playmaker scripting tools provided by Hutong Games (http://www.hutonggames.com).
+
+* _(List other resources from external sources here. For instance, if we use Top Down SF assets we should acknowledge that and put a link to their web page or a link to the resource in the Assets Store)_.
